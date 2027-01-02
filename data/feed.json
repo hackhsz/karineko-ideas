@@ -1,6 +1,131 @@
 {
- "updated": "2027-01-01T08:11+00:00",
+ "updated": "2027-01-02T12:28+00:00",
  "days": [
+  {
+   "day": "2027-01-02",
+   "videos": [
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/WPztA4ctLbc",
+     "title": "Layered Gold Necklaces Without Tangling ✨ #Shorts",
+     "creator": "Glow & Grace Finds",
+     "views": "",
+     "topic": "fashion",
+     "thumb": "thumbs/youtube-WPztA4ctLbc.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/4_-qyBsK8nk",
+     "title": "Budget Necklace layering Ideas 💖 #jewellery #necklace #styling",
+     "creator": "LUMINORA",
+     "views": "",
+     "topic": "fashion",
+     "thumb": "thumbs/youtube-4_-qyBsK8nk.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/67ebmon0ESI",
+     "title": "Quiet luxury is never loud, and these big pearl earrings are exactly that. Classy, polishe",
+     "creator": "julesuncut",
+     "views": "",
+     "topic": "fashion",
+     "thumb": "thumbs/youtube-67ebmon0ESI.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/mS1DK1so5No",
+     "title": "Why do men wear pearls in Hollywood? #celebrity #hollywood #fame #celebrity #pearl",
+     "creator": "A Truth For You ",
+     "views": "",
+     "topic": "fashion",
+     "thumb": "thumbs/youtube-mS1DK1so5No.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/eKtNYtAI_Mk",
+     "title": "Jewelry Packing ASMR 💍 Satisfying 925 Silver Orders & Packaging",
+     "creator": "Blingbale",
+     "views": "",
+     "topic": "business",
+     "thumb": "thumbs/youtube-eKtNYtAI_Mk.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/mIlQpJj-dbk",
+     "title": "ASMR Jewelry Packing ✨ Real Orders, Beautiful Packaging & Satisfying Details",
+     "creator": "Blingbale",
+     "views": "",
+     "topic": "business",
+     "thumb": "thumbs/youtube-mIlQpJj-dbk.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/aCO1Dka6frc",
+     "title": "Learn to silversmith and start a jewelry shop",
+     "creator": "urjewelrygirl",
+     "views": "",
+     "topic": "business",
+     "thumb": "thumbs/youtube-aCO1Dka6frc.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/x5qrGX-3Maw",
+     "title": "Wait, You Get Paid to Do That? How My Park Lane Jewelry Business Actually Works",
+     "creator": "",
+     "views": "",
+     "topic": "business",
+     "thumb": "thumbs/youtube-x5qrGX-3Maw.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/N2bYhTlEV9c",
+     "title": "How to Photograph Jewelry Without a Studio (2027): 1 Photo to 6 AI Shots #jewelry",
+     "creator": "AI Jewelry Model",
+     "views": "",
+     "topic": "business",
+     "thumb": "thumbs/youtube-N2bYhTlEV9c.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/APIeN7hhIjk",
+     "title": "One diffuser move for jewelry in clouds | Jewelry Photo Retouching | VITA Studio 27",
+     "creator": "",
+     "views": "",
+     "topic": "business",
+     "thumb": "thumbs/youtube-APIeN7hhIjk.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/sbnsBXfSLjk",
+     "title": "Dior Spring Beauty 2027: Lemon Bloom Now Available! Links 🍋 #dior #diorbeauty #diorbeautylovers",
+     "creator": "Laura Posse",
+     "views": "",
+     "topic": "beauty",
+     "thumb": "thumbs/youtube-sbnsBXfSLjk.jpg"
+    },
+    {
+     "platform": "youtube",
+     "format": "video",
+     "url": "https://www.youtube.com/shorts/qoKg90dPyro",
+     "title": "Look what I got from DIOR SPRING 2027 MAKEUP COLLECTION #diorbeauty2027 # #rosemarylado",
+     "creator": "Rosemary Lado",
+     "views": "",
+     "topic": "cosmetics",
+     "thumb": "thumbs/youtube-qoKg90dPyro.jpg"
+    }
+   ]
+  },
   {
    "day": "2027-01-01",
    "videos": [
@@ -1535,10 +1660,6 @@
      "thumb": "thumbs/youtube-SnG1N6zvSnU.jpg"
     }
    ]
-  },
-  {
-   "day": "2026-12-18",
-   "videos": []
   }
  ]
 }
